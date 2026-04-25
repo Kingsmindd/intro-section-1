@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="max-w-[375px] bg-gray-50 md:max-w-[1440px] md:h-[1000px]">
+    <nav
+      class="flex items-center justify-between mt-[20px]"
+      relative
+      md:w-[1440px]
+      md:flex
+      md:items-center
+    >
+      <img
+        src="/images/logo.svg"
+        alt=""
+        class="md:items-center md:ps-[30px] md:mb-[90px]"
+      />
+
+      <div
+        class="flex flex-col gap-2 sm:hidden cursor-pointer bg-[white]"
+        id="hamburger"
+      >
+        <div class="h-0.5 w-8 rounded bg-gray-900" id="bar"></div>
+        <div class="h-0.5 w-8 rounded bg-gray-900" id="bar"></div>
+        <div class="h-0.5 w-8 rounded bg-gray-900" id="bar"></div>
+      </div>
+
+      <!-- DESKTOP NAV BAR -->
+
+      <div
+        class="hidden sm:block md:flex md:gap-200 ps-[30px] items-center text-[18px] text-gray-500 text-[18px] font-[Epilogue]"
+      >
+        <div class="flex gap-15 items-center relative">
+          <div class="flex flex-col items-center relative mt-[7px]">
+            <div id="deskFeatureBtn">
+              <h2 class="flex items-center cursor-pointer top-[10] gap-1">
+                Features
+                <div class="flex">
+                  <span
+                    ><img
+                      src="/images/icon-arrow-down.svg"
+                      alt=""
+                      class="transition-transform duraction-300"
+                      id="deskFeaturesArrow"
+                  /></span>
+                </div>
+              </h2>
+            </div>
+            <div
+              class="flex flex-col items-center w-[90px] bg-white opacity-0 transition-all duration-500 ease-in-out origin-top"
+              id="deskFeaturesMenu"
+            >
+              <div class="items-center flex w-[90px] gap-2">
+                <img src="/images/icon-todo.svg" alt="" />
+                <a href="" class="">To do list</a>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <img src="/images/icon-calendar.svg" alt="" />
+                <a href=""> Calender</a>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <img src="/images/icon-reminders.svg" alt="" />
+                <a href="">Reminder</a>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <img src="/images/icon-planning.svg" alt="" />
+                <a href="">Planing</a>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col item-start mb-[19px]">
+            <div id="deskCompanyBtn">
+              <h2 class="flex items-center cursor-pointer gap-1">
+                Company
+                <span
+                  ><img
+                    src="/images/icon-arrow-down.svg"
+                    alt=""
+                    class="transition-transform duraction-300"
+                    id="deskCompanyBtnArrow"
+                /></span>
+              </h2>
+            </div>
+            <div>
+              <div
+                class="flex top-[100] flex-col ps-[20px] w-[90px] bg-white opacity-0 transition-all duration-500 ease-in-out origin-top bg-white"
+                id="deskCompanyMenu"
+              >
+                <a href="">History</a>
+                <a href="">Our team</a>
+                <a href="">Blog</a>
+              </div>
+            </div>
+          </div>
+          <div class="flex mb-[97px] gap-10">
+            <a href="">Careers</a>
+            <a href="">About</a>
+          </div>
+        </div>
+
+        <div class="flex gap-5 items-center mb-[90px]">
+          <a href=" "> Login</a>
+          <button
+            class="border-[2px] border-gray-500 px-[30px] py-[10px] rounded-[15px] text-gray-500 cursor-pointer"
+          >
+            Register
+          </button>
+        </div>
+      </div>
+      <!-- =============== -->
+
+      <!-- =====MOBILE NAV======= -->
+      <div
+        class="fixed top-[50px] right-[0px] w-[200px] h-[900px] opacity-[100] ps-[10px] text-gray-500 text-[18px] font-[Epilogue] opacity-[0] sm:hidden transition-all duration-500 ease-in-out origin-right bg-white shadow-lg scale-y-0 gap-10"
+        id="mobileMenu"
+      >
+        <div class="flex-col gap-[30px]">
+          <div id="featuresBtn">
+            <h2
+              class="cursor-pointer flex items-center gap-2"
+              aria-expanded="false"
+            >
+              Features
+              <div class="flex">
+                <!-- <span id="featuresArrowDown"
+                  ><img
+                    src="/images/icon-arrow-down.svg"
+                    alt=""
+                    class="transition-transform duraction-300"
+                /></span> -->
+                <span id="featuresArrowUp"
+                  ><img
+                    src="/images/icon-arrow-down.svg"
+                    alt=""
+                    class="transition-transform duraction-300"
+                /></span>
+              </div>
+            </h2>
+          </div>
+          <div
+            class="top-[5] flex-col gap-3 ps-[20px] hidden"
+            id="featuresMenu"
+          >
+            <ul>
+              <li>
+                <a href="#" class="flex items-center gap-2">
+                  To do list
+                  <span><img src="/images/icon-todo.svg" alt="" /></span
+                ></a>
+              </li>
+              <li>
+                <a href="#" class="flex items-center gap-2">
+                  Calender
+                  <span><img src="/images/icon-calendar.svg" alt="" /></span
+                ></a>
+              </li>
+              <li>
+                <a href="#" class="flex items-center gap-2"
+                  >Reminders
+                  <span><img src="/images/icon-reminders.svg" alt="" /></span
+                ></a>
+              </li>
+              <li>
+                <a href="#" class="flex items-center gap-2">
+                  Plaining
+                  <span><img src="/images/icon-planning.svg" alt="" /></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="[30px] flex flex-col gap-4 mt-[20px]" id="companyBtn">
+          <h2 class="flex items-center cursor-pointer gap-2">
+            Company
+            <div>
+              <span
+                ><img
+                  src="/images/icon-arrow-down.svg"
+                  alt=""
+                  id="companyBtnArrow"
+                  class="transition-transform duraction-300"
+              /></span>
+            </div>
+          </h2>
+          <div
+            class="flex top-[100] flex-col gap-2 ps-[20px] hidden"
+            id="companyMenu"
+          >
+            <a href="#">History</a>
+            <a href="#">Our team</a>
+            <a href="#">Blog</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col pt-[30px] gap-2 text-gray-500 mb-[60px]">
+          <a href="#">Careers</a>
+          <a href="#"> About</a>
+        </div>
+
+        <div class="flex flex-col items-center gap-5">
+          <a href="" class="text-gray-500">Login</a>
+          <button
+            class="border-[2px] border-gray-500 px-[50px] py-[10px] rounded-[15px] text-gray-500"
+          >
+            Register
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="mt-[50px] md:w-[1440px]">
+      <img src="/images/image-hero-mobile.png" alt="" class="sm:hidden" />
+    </header>
+
+    <!-- DESKTOP SECTION -->
+    <section
+      class="hidden sm:block md:flex md:flex-row-reverse md:w-[1440px] md:items-center md:gap-20 ms-[30px]"
+    >
+      <div>
+        <img
+          src="images/image-hero-desktop.png"
+          alt=""
+          class="hidden sm:block w-[800px] h-[800px]"
+        />
+      </div>
+
+      <div class="flex flex-col items-start mt-[250px] md:w-[550px] gap-17">
+        <h2
+          class="text-[60px] text-start font-bold leading-[50px] tracking-[2px]"
+        >
+          Make remote work
+        </h2>
+        <p
+          class="text-center text-gray-500 text-[18px] font-medium px-[15px] text-start"
+        >
+          Get your team in sync, no matter your location. streamline proceses ,
+          create team rituals, and watch productivity soar
+        </p>
+        <button
+          class="text-white bg-gray-900 px-[50px] py-[15px] rounded-[12px] font-bold text-start"
+        >
+          Learn more
+        </button>
+
+        <div class="flex items-center mt-[70px] gap-15">
+          <img src="/images/client-databiz.svg" alt="" class="w-[90px]" />
+          <img src="/images/client-audiophile.svg" alt="" class="w-[90px]" />
+          <img src="/images/client-meet.svg" alt="" class="w-[90px]" />
+          <img src="/images/client-maker.svg" alt="" class="w-[90p]" />
+        </div>
+      </div>
+    </section>
+    <!-- ======= =====-->
+
+    <!-- MOBILE SECTION -->
+    <section class="flex flex-col items-center gap-4 pt-[30px] sm:hidden">
+      <h2 class="text-center text-[40px] font-bold text-gray-900">
+        Make remote work
+      </h2>
+      <p class="text-center text-gray-500 text-[18px] font-medium px-[15px]">
+        Get your team in sync, no matter your location. streamline proceses ,
+        create team rituals, and watch productivity soar
+      </p>
+      <button
+        class="text-white bg-gray-900 px-[50px] py-[15px] rounded-[12px] font-bold"
+      >
+        Learn more
+      </button>
+    </section>
+
+    <section
+      class="flex items-center pt-[30px] justify-between ps-[8px] md:hidden"
+    >
+      <img src="/images/client-databiz.svg" alt="" class="w-[70px]" />
+      <img src="/images/client-audiophile.svg" alt="" class="w-[70px]" />
+      <img src="/images/client-meet.svg" alt="" class="w-[70px]" />
+      <img src="/images/client-maker.svg" alt="" class="w-[70px]" />
+    </section>
+    <!-- ========== -->
+
+    <script src="/main.js"></script>
+  </body>
+</html>
